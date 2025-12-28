@@ -1,0 +1,15 @@
+# Env
+.env
+
+# Data (indices, results)
+data/
+
+# Documents (download separately)
+questions_data/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
